@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.72.3] - 2026-11-28
+
+Documentation only: no behaviour changes.
+
+- CHANGELOG.md: the 0.72.2 entry no longer says the 0.72.1 entry is above it; 0.72.1 is marked as never released, and the entry names the one refusal-code change it had left out. (#248)
+- SECURITY.md: a new security policy file that says a security problem is reported privately through the repository's Security tab. (#250)
+
 ## [0.72.2] - 2026-11-27
 
 `append` no longer carries code that refuses input retired in earlier releases, and the evaluation harness under `evals/` is removed. Version 0.72.1 was prepared (its entry below) but never tagged or published; its change is released here, so 0.72.2 follows 0.72.0 on the release page.
