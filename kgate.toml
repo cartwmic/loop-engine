@@ -5,7 +5,7 @@
 # Sizing (dotfiles docs/kgate.md): memory is the scheduler request, memory_limit the OOM limit. The request is 5632Mi (5.5 GiB),
 # 1.2x the 4.46 GiB working-set peak (max of 13 baseline runs; working set 3.6 to 4.5 GiB; RSS up to 2.7 GiB) rounded up to 0.5 GiB.
 # The 3584Mi request was below the working set, so the pod was first in line for eviction. The limit stays 8Gi: the 8.0 GiB peak is page cache filling the limit, not real use.
-image  = "ghcr.io/cartwmic/kgate@sha256:9d1f630847066b1608cb18783ff03403734dd8442624f1055849bdf345ffeb38"
+image  = "ghcr.io/cartwmic/kgate@sha256:ff66b5b6b445ca05d1173a0de610122b9c7d094669d42933755de0564e23cd56"
 cpu    = 12
 memory = "5632Mi"
 memory_limit = "8Gi"
